@@ -53,7 +53,7 @@ window.PORTFOLIO_FR = {
 
   /* Projects */
   'Selected work': 'Projets choisis',
-  'Eight projects, eight real problems.': 'Huit projets, huit vrais problèmes.',
+  'Ten projects, ten real problems.': 'Dix projets, dix vrais problèmes.',
   'Live': 'En ligne',
   'Visit live site': 'Voir le site',
   'Technologies': 'Technologies',
@@ -77,6 +77,23 @@ window.PORTFOLIO_FR = {
   'Monthly charts, top agents, printable receipts and Excel export': 'Graphiques mensuels, meilleurs agents, reçus imprimables et export Excel',
   'French and English interface, with dark and light modes': 'Interface en français et en anglais, avec modes sombre et clair',
   'BlueSky Transactions landing page in French for sending money across Africa': 'Page d\'accueil de BlueSky Transactions pour envoyer de l\'argent à travers l\'Afrique',
+
+  'AI language platform': 'Plateforme d\'IA pour les langues',
+  'Lead developer, 110 commits': 'Développeur principal, 110 commits',
+  'An AI assistant for the national languages of the DR Congo: Lingala, Swahili, Tshiluba and Kikongo. Speakers contribute translations and recorded dialogues, and the validated data trains translation, speech recognition and text-to-speech models.': 'Un assistant IA pour les langues nationales de la RDC : lingala, swahili, tshiluba et kikongo. Les locuteurs proposent des traductions et des dialogues enregistrés, et les données validées entraînent des modèles de traduction, de reconnaissance vocale et de synthèse vocale.',
+  'Chat and translation in the same language, plus a live voice mode you can interrupt': 'Conversation et traduction dans la même langue, avec un mode voix en direct que l\'on peut interrompre',
+  'Every sentence proposed by at least 10 people and approved by an admin before training': 'Chaque phrase proposée par au moins 10 personnes et validée par un administrateur avant l\'entraînement',
+  'Flashcards and quizzes built only from validated data, with recorded pronunciation': 'Cartes et quiz créés uniquement à partir des données validées, avec la prononciation enregistrée',
+  'OkapiAI chat screen with a greeting in Lingala, Swahili and Tshiluba and a language menu': 'Écran de conversation d\'OkapiAI avec une salutation en lingala, swahili et tshiluba et un menu de langue',
+  'View code on GitHub': 'Voir le code sur GitHub',
+
+  'Job and internship board': 'Plateforme d\'emplois et de stages',
+  'In collaboration with Eliel Mulongo': 'En collaboration avec Eliel Mulongo',
+  'A job and internship board for Namibia where only organisations approved by an administrator can publish. Students and professionals search the listings, apply and follow each application until they get an answer.': 'Une plateforme d\'emplois et de stages pour la Namibie où seules les organisations approuvées par un administrateur peuvent publier. Étudiants et professionnels consultent les offres, postulent et suivent chaque candidature jusqu\'à obtenir une réponse.',
+  'Three dashboards: job seeker, organisation and administrator': 'Trois tableaux de bord : candidat, organisation et administrateur',
+  'Applicant pipeline from submitted to shortlisted, interview and hired': 'Suivi des candidats : envoyée, présélectionnée, entretien, embauché',
+  'Premium plan with job alerts, notifications and LinkedIn jobs from a Node server': 'Offre Premium avec alertes emploi, notifications et offres LinkedIn via un serveur Node',
+  'JobHunt home page with the headline Your next internship starts here and a job search bar': 'Page d\'accueil de JobHunt avec le titre Your next internship starts here et une barre de recherche d\'emplois',
 
   'Rental search platform': 'Plateforme de recherche de locations',
   'Rental listings from across Namibia gathered in one place, with every post checked for deposit-scam warning signs before renters see it. Search by suburb, budget and bedrooms in Windhoek, Swakopmund and Walvis Bay.': 'Les annonces de location de toute la Namibie réunies en un seul endroit, chaque annonce étant vérifiée pour repérer les signes d\'arnaque à la caution avant que les locataires la voient. Recherche par quartier, budget et nombre de chambres à Windhoek, Swakopmund et Walvis Bay.',
