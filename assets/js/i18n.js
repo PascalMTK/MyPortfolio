@@ -54,6 +54,7 @@ window.PORTFOLIO_FR = {
   /* Projects */
   'Selected work': 'Projets choisis',
   'Ten projects, ten real problems.': 'Dix projets, dix vrais problèmes.',
+  'Eleven projects, eleven real problems.': 'Onze projets, onze vrais problèmes.',
   'Live': 'En ligne',
   'Visit live site': 'Voir le site',
   'Technologies': 'Technologies',
@@ -141,6 +142,19 @@ window.PORTFOLIO_FR = {
   'Also built': 'Autres réalisations',
   'NUST Electronic Voting': 'Vote électronique NUST',
   'A JavaFX and MySQL desktop app for student elections, with one vote per student per election.': 'Une application de bureau JavaFX et MySQL pour les élections étudiantes, avec un seul vote par étudiant et par élection.',
+  'Student election system': 'Système d\'élections étudiantes',
+  'More screens': 'Autres écrans',
+  'University project, NUST': 'Projet universitaire, NUST',
+  'Screens shown with sample election data': 'Écrans présentés avec des données d\'élection fictives',
+  'A desktop app that runs Student Representative Council elections at the Namibia University of Science and Technology. Students vote, candidates run their campaigns and administrators control each election from start to finish.': 'Une application de bureau qui gère les élections du conseil représentatif des étudiants à la Namibia University of Science and Technology. Les étudiants votent, les candidats mènent leur campagne et les administrateurs pilotent chaque élection du début à la fin.',
+  'Separate portals for students, candidates and administrators': 'Des espaces distincts pour les étudiants, les candidats et les administrateurs',
+  'One vote per student per election, enforced in the database': 'Un seul vote par étudiant et par élection, garanti par la base de données',
+  'Candidate approval, live results with turnout and election history': 'Validation des candidats, résultats en direct avec la participation et historique des élections',
+  'NUST Electronic Voting home screen with Student, Candidate and Administrator portals': 'Écran d\'accueil du vote électronique NUST avec les espaces étudiant, candidat et administrateur',
+  'Student dashboard showing open elections and a Vote Now prompt': 'Tableau de bord étudiant avec les élections ouvertes et une invitation à voter',
+  'Ballot screen with candidate cards for President and Secretary General': 'Bulletin de vote avec les fiches des candidats à la présidence et au secrétariat général',
+  'Admin dashboard with election stats and management tools': 'Tableau de bord administrateur avec les statistiques et les outils de gestion des élections',
+  'Live results screen with vote counts and percentages per candidate': 'Résultats en direct avec le nombre de voix et le pourcentage de chaque candidat',
   'Blue Sky Website': 'Site web Blue Sky',
 
   /* Skills */

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=9">
+  <link rel="stylesheet" href="assets/css/style.css?v=10">
   <script>
     document.documentElement.classList.add('js');
     try { var th = localStorage.getItem('theme'); if (th === 'dark' || th === 'light') document.documentElement.setAttribute('data-theme', th); } catch (e) {}
@@ -136,10 +136,9 @@
               <ol class="toc">
                 <li><a href="#about"><b>01</b><span>About me</span><i></i><em>2</em></a></li>
                 <li><a href="#projects"><b>02</b><span>Selected work</span><i></i><em>4</em></a></li>
-                <li><a href="#also"><b>03</b><span>Also built</span><i></i><em>25</em></a></li>
-                <li><a href="#skills"><b>04</b><span>Skills</span><i></i><em>26</em></a></li>
-                <li><a href="#workflow"><b>05</b><span>Workflow</span><i></i><em>27</em></a></li>
-                <li><a href="#contact"><b>06</b><span>Contact</span><i></i><em>29</em></a></li>
+                <li><a href="#skills"><b>03</b><span>Skills</span><i></i><em>28</em></a></li>
+                <li><a href="#workflow"><b>04</b><span>Workflow</span><i></i><em>29</em></a></li>
+                <li><a href="#contact"><b>05</b><span>Contact</span><i></i><em>31</em></a></li>
               </ol>
               <p class="note">Scroll to turn the pages, or use the arrows.</p>
               <p class="pn mono">1</p>
@@ -161,7 +160,7 @@
               <p>I like the whole journey. I model the data, write the rules, design the screens and put the product online. I care about clean architecture and careful UX, and I keep learning new tools because each project asks for something different.</p>
               <dl class="stats">
                 <div class="stat stat--wide"><dt>Live in production</dt><dd>7</dd></div>
-                <div class="stat"><dt>Featured projects</dt><dd>10</dd></div>
+                <div class="stat"><dt>Featured projects</dt><dd>11</dd></div>
                 <div class="stat"><dt>Commits on these projects</dt><dd>300+</dd></div>
               </dl>
               <p class="fact"><svg width="16" height="16" aria-hidden="true"><use href="#i-pin"/></svg>Windhoek, Namibia</p>
@@ -174,7 +173,7 @@
             <article class="page front opener" id="projects" data-page="4">
               <p class="rh mono">Chapter 02</p>
               <p class="kick">Selected work</p>
-              <h2>Ten projects, ten real problems.</h2>
+              <h2>Eleven projects, eleven real problems.</h2>
               <p class="mono opener__label">In this chapter</p>
               <ol class="toc toc--sm">
                 <li><a href="#p-okapi"><b>#01</b><span>OkapiAI</span><i></i><em>5</em></a></li>
@@ -187,6 +186,7 @@
                 <li><a href="#p-smartcut"><b>#08</b><span>Smart Cut Barbershop</span><i></i><em>19</em></a></li>
                 <li><a href="#p-esell"><b>#09</b><span>E-Sell Namibia</span><i></i><em>21</em></a></li>
                 <li><a href="#p-microwide"><b>#10</b><span>Microwide Kids</span><i></i><em>23</em></a></li>
+                <li><a href="#p-voting"><b>#11</b><span>NUST Electronic Voting</span><i></i><em>25</em></a></li>
               </ol>
               <p class="pn mono">4</p>
             </article>
@@ -458,20 +458,51 @@
               <a class="link" href="https://app.oryxai.win/" target="_blank" rel="noopener">Visit live site <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               <p class="pn mono">24</p>
             </article>
-            <article class="page back" id="also" data-page="25">
-              <p class="rh mono">Chapter 03</p>
-              <p class="kick">Also built</p>
-              <ul class="more">
-                <li><b>NUST Electronic Voting</b><span>A JavaFX and MySQL desktop app for student elections, with one vote per student per election.</span></li>
-              </ul>
+            <article class="page back pj" id="p-voting" data-page="25">
+              <p class="rh mono">Pascal Mutaka</p>
+              <p class="pj__meta"><b>#11</b> Student election system</p>
+              <h3>NUST Electronic Voting</h3>
+              <figure class="shot">
+                <div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>NUST Electronic Voting System</span></div>
+                <img src="assets/img/nust-voting.webp" width="1280" height="800" loading="lazy" alt="NUST Electronic Voting home screen with Student, Candidate and Administrator portals">
+              </figure>
+              <p class="pj__role">University project, NUST</p>
               <p class="pn mono">25</p>
             </article>
           </div>
 
           <!-- Leaf 14 -->
           <div class="leaf">
-            <article class="page front" id="skills" data-page="26">
-              <p class="rh mono">Chapter 04</p>
+            <article class="page front pj-r" data-page="26">
+              <p class="rh mono">Chapter 02</p>
+              <p>A desktop app that runs Student Representative Council elections at the Namibia University of Science and Technology. Students vote, candidates run their campaigns and administrators control each election from start to finish.</p>
+              <ul class="points">
+                <li>Separate portals for students, candidates and administrators</li>
+                <li>One vote per student per election, enforced in the database</li>
+                <li>Candidate approval, live results with turnout and election history</li>
+              </ul>
+              <ul class="chips" aria-label="Technologies"><li>Java</li><li>JavaFX</li><li>MySQL</li><li>JDBC</li></ul>
+              <a class="link" href="https://github.com/PascalMTK/NUST-Electronic-Voting-System-ok" target="_blank" rel="noopener">View code on GitHub <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <p class="pn mono">26</p>
+            </article>
+            <article class="page back pj" id="p-voting-screens" data-page="27">
+              <p class="rh mono">Pascal Mutaka</p>
+              <p class="pj__meta"><b>#11</b> More screens</p>
+              <div class="shots">
+                <figure class="shot"><img src="assets/img/nust-voting-student.webp" width="1280" height="800" loading="lazy" alt="Student dashboard showing open elections and a Vote Now prompt"></figure>
+                <figure class="shot"><img src="assets/img/nust-voting-ballot.webp" width="1280" height="800" loading="lazy" alt="Ballot screen with candidate cards for President and Secretary General"></figure>
+                <figure class="shot"><img src="assets/img/nust-voting-admin.webp" width="1280" height="800" loading="lazy" alt="Admin dashboard with election stats and management tools"></figure>
+                <figure class="shot"><img src="assets/img/nust-voting-results.webp" width="1280" height="800" loading="lazy" alt="Live results screen with vote counts and percentages per candidate"></figure>
+              </div>
+              <p class="pj__role">Screens shown with sample election data</p>
+              <p class="pn mono">27</p>
+            </article>
+          </div>
+
+          <!-- Leaf 15 -->
+          <div class="leaf">
+            <article class="page front" id="skills" data-page="28">
+              <p class="rh mono">Chapter 03</p>
               <p class="kick">Skills</p>
               <h2>The tools I reach for.</h2>
               <div class="skills">
@@ -480,23 +511,23 @@
                 <div class="grp"><p class="grp__h"><b>#03</b> Data</p><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Firebase</li><li>Prisma</li><li>SQLite</li><li>MongoDB</li></ul></div>
                 <div class="grp"><p class="grp__h"><b>#04</b> Tools</p><ul class="chips"><li>Git</li><li>Docker</li><li>Vercel</li><li>Figma</li><li>Postman</li><li>OpenAI APIs</li></ul></div>
               </div>
-              <p class="pn mono">26</p>
+              <p class="pn mono">28</p>
             </article>
-            <article class="page back" id="workflow" data-page="27">
-              <p class="rh mono">Chapter 05</p>
+            <article class="page back" id="workflow" data-page="29">
+              <p class="rh mono">Chapter 04</p>
               <p class="kick">Workflow</p>
               <h2>How I take a project from idea to live.</h2>
               <figure class="film" aria-hidden="true">
                 <video id="workflowFilm" poster="assets/video/workflow-poster.webp" width="960" height="720" muted loop playsinline preload="none"><source src="assets/video/workflow.mp4" type="video/mp4"></video>
               </figure>
-              <p class="pn mono">27</p>
+              <p class="pn mono">29</p>
             </article>
           </div>
 
-          <!-- Leaf 15 -->
+          <!-- Leaf 16 -->
           <div class="leaf">
-            <article class="page front" data-page="28">
-              <p class="rh mono">Chapter 05</p>
+            <article class="page front" data-page="30">
+              <p class="rh mono">Chapter 04</p>
               <ol class="flow">
                 <li><span>#01</span><h3>Understand</h3><p>I start with who uses it and what goes wrong for them today.</p></li>
                 <li><span>#02</span><h3>Model the rules</h3><p>I design the data and business rules first, so the system stays correct as it grows.</p></li>
@@ -507,10 +538,10 @@
                 <p>First, solve the problem. Then, write the code.</p>
                 <cite>John Johnson</cite>
               </blockquote>
-              <p class="pn mono">28</p>
+              <p class="pn mono">30</p>
             </article>
-            <article class="page back" id="contact" data-page="29">
-              <p class="rh mono">Chapter 06</p>
+            <article class="page back" id="contact" data-page="31">
+              <p class="rh mono">Chapter 05</p>
               <p class="kick">Contact</p>
               <h2>Have a problem worth solving?</h2>
               <p class="lead">I'm open to full stack roles and freelance projects. Tell me what you're building.</p>
@@ -521,22 +552,22 @@
                 <li><a href="https://www.facebook.com/profile.php?id=61579737223053" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-facebook"/></svg>Facebook</a></li>
               </ul>
               <a class="btn btn--pri" href="mailto:pascalmutaka99@gmail.com">Email me <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              <p class="pn mono">29</p>
+              <p class="pn mono">31</p>
             </article>
           </div>
 
-          <!-- Leaf 16 -->
+          <!-- Leaf 17 -->
           <div class="leaf">
-            <article class="page front the-end" data-page="30">
+            <article class="page front the-end" data-page="32">
               <p class="rh mono">Pascal Mutaka</p>
               <div class="the-end__in">
                 <p class="the-end__t">The end</p>
                 <p>Thank you for reading.</p>
                 <a class="btn" href="#book" data-cover>Back to the cover <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
               </div>
-              <p class="pn mono">30</p>
+              <p class="pn mono">32</p>
             </article>
-            <article class="page back cover cover--back" data-page="31">
+            <article class="page back cover cover--back" data-page="33">
               <div class="cover__in">
                 <img src="assets/img/favicon.svg" width="40" height="40" alt="">
                 <p class="cover__sub">Written and built in Windhoek, Namibia.</p>
@@ -548,7 +579,7 @@
 
         <div class="book-ctl" id="bookCtl">
           <button type="button" class="icon-btn" id="prevPage" aria-label="Previous page"><svg width="18" height="18" aria-hidden="true"><use href="#i-left"/></svg></button>
-          <span class="mono book-ctl__n" id="pageNum" aria-live="polite">00 / 16</span>
+          <span class="mono book-ctl__n" id="pageNum" aria-live="polite">00 / 17</span>
           <button type="button" class="icon-btn" id="nextPage" aria-label="Next page"><svg width="18" height="18" aria-hidden="true"><use href="#i-right"/></svg></button>
         </div>
       </div>
@@ -564,7 +595,7 @@
   </footer>
 
   <script src="assets/js/vendor/lenis.min.js" defer></script>
-  <script src="assets/js/i18n.js?v=9" defer></script>
-  <script src="assets/js/main.js?v=9" defer></script>
+  <script src="assets/js/i18n.js?v=10" defer></script>
+  <script src="assets/js/main.js?v=10" defer></script>
 </body>
 </html>

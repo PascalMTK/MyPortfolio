@@ -283,6 +283,8 @@ button { font: inherit; color: inherit; }
 .shot__bar i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
 .shot__bar span { margin-left: .6em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .shot img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: .7em; margin-bottom: 1em; }
+.shots .shot { margin-bottom: 0; border-radius: 6px; }
 .pj__role { font-family: var(--mono); font-size: .78em; color: var(--muted); }
 .points { margin: 0 0 1.2em; }
 .points li { position: relative; padding-left: 1.3em; margin-bottom: .5em; font-size: .95em; }
