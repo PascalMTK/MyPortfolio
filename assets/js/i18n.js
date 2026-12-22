@@ -53,7 +53,7 @@ window.PORTFOLIO_FR = {
 
   /* Projects */
   'Selected work': 'Projets choisis',
-  'Seven projects, seven real problems.': 'Sept projets, sept vrais problèmes.',
+  'Eight projects, eight real problems.': 'Huit projets, huit vrais problèmes.',
   'Live': 'En ligne',
   'Visit live site': 'Voir le site',
   'Technologies': 'Technologies',
@@ -77,6 +77,13 @@ window.PORTFOLIO_FR = {
   'Monthly charts, top agents, printable receipts and Excel export': 'Graphiques mensuels, meilleurs agents, reçus imprimables et export Excel',
   'French and English interface, with dark and light modes': 'Interface en français et en anglais, avec modes sombre et clair',
   'BlueSky Transactions landing page in French for sending money across Africa': 'Page d\'accueil de BlueSky Transactions pour envoyer de l\'argent à travers l\'Afrique',
+
+  'Rental search platform': 'Plateforme de recherche de locations',
+  'Rental listings from across Namibia gathered in one place, with every post checked for deposit-scam warning signs before renters see it. Search by suburb, budget and bedrooms in Windhoek, Swakopmund and Walvis Bay.': 'Les annonces de location de toute la Namibie réunies en un seul endroit, chaque annonce étant vérifiée pour repérer les signes d\'arnaque à la caution avant que les locataires la voient. Recherche par quartier, budget et nombre de chambres à Windhoek, Swakopmund et Walvis Bay.',
+  'Rule-based trust score: Verified, Caution or High risk on every listing': 'Score de confiance basé sur des règles : Vérifié, Prudence ou Risque élevé sur chaque annonce',
+  'Text parsing that turns free-form posts into rent, suburb and bedrooms': 'Analyse de texte qui transforme les annonces libres en loyer, quartier et nombre de chambres',
+  'Listings gathered several times a day, with free email alerts': 'Annonces collectées plusieurs fois par jour, avec alertes e-mail gratuites',
+  'RentNamib home page with the headline Find your next home in Namibia, without the scams and a rental search panel': 'Page d\'accueil de RentNamib avec le titre Find your next home in Namibia, without the scams et un panneau de recherche de locations',
 
   'Money transfer website': 'Site de transfert d\'argent',
   'Built for Blue Sky Money Transfer': 'Réalisé pour Blue Sky Money Transfer',
