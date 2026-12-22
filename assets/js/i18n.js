@@ -80,7 +80,6 @@ window.PORTFOLIO_FR = {
   'BlueSky Transactions landing page in French for sending money across Africa': 'Page d\'accueil de BlueSky Transactions pour envoyer de l\'argent à travers l\'Afrique',
 
   'AI language platform': 'Plateforme d\'IA pour les langues',
-  'Lead developer, 110 commits': 'Développeur principal, 110 commits',
   'An AI assistant for the national languages of the DR Congo: Lingala, Swahili, Tshiluba and Kikongo. Speakers contribute translations and recorded dialogues, and the validated data trains translation, speech recognition and text-to-speech models.': 'Un assistant IA pour les langues nationales de la RDC : lingala, swahili, tshiluba et kikongo. Les locuteurs proposent des traductions et des dialogues enregistrés, et les données validées entraînent des modèles de traduction, de reconnaissance vocale et de synthèse vocale.',
   'Chat and translation in the same language, plus a live voice mode you can interrupt': 'Conversation et traduction dans la même langue, avec un mode voix en direct que l\'on peut interrompre',
   'Every sentence proposed by at least 10 people and approved by an admin before training': 'Chaque phrase proposée par au moins 10 personnes et validée par un administrateur avant l\'entraînement',
